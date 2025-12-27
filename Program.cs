@@ -64,11 +64,11 @@ namespace IngameScript
             Runtime.UpdateFrequency = UpdateFrequency.Update1;
         }
 
-        public void Save()
-        {
-            // 保存参数配置到Me.CustomData
-            Me.CustomData = 参数们.生成配置字符串();
-        }
+        // public void Save()
+        // {
+        //     // 保存参数配置到Me.CustomData
+        //     Me.CustomData = 参数们.生成配置字符串();
+        // }
 
         public void Main(string argument, UpdateType updateSource)
         {
@@ -84,7 +84,7 @@ namespace IngameScript
             if (更新计数器 % 100 == 0 || argument == 初始化指令)
             {
                 导弹识别器.识别导弹();
-                显示信息.AppendLine($"✓ 待发射导弹: {导弹识别器.待发射数量}");
+                显示信息.AppendLine($"待发射导弹: {导弹识别器.待发射数量}");
             }
             else
             {
@@ -143,7 +143,7 @@ namespace IngameScript
             {
                 显示信息.AppendLine("重新识别导弹...");
                 导弹识别器.识别导弹();
-                显示信息.AppendLine($"✓ 待发射导弹: {导弹识别器.待发射数量}");
+                显示信息.AppendLine($"待发射导弹: {导弹识别器.待发射数量}");
             }
             else
             {
